@@ -1,0 +1,73 @@
+{
+  "pack": {
+    "pack_format": 75,
+    "min_format": 18,
+    "max_format": 75,
+    "description": "§fРесурс пак проекта §c§l@§6§lTimeToPlay",
+    "supported_formats": {
+      "min_inclusive": 18,
+      "max_inclusive": 75
+    }
+  },
+  "overlays": {
+    "entries": [
+      {
+        "directory": "overlay_1_21_4",
+        "formats": [
+          46,
+          55
+        ],
+        "min_format": 46,
+        "max_format": 55
+      },
+      {
+        "directory": "overlay_1_21_6",
+        "formats": [
+          56,
+          74
+        ],
+        "min_format": 56,
+        "max_format": 74
+      },
+      {
+        "directory": "overlay_1_21_11",
+        "formats": [
+          75,
+          75
+        ],
+        "min_format": 75,
+        "max_format": 75
+      },
+      {
+        "directory": "overlay_26_1",
+        "formats": [
+          84,
+          84
+        ],
+        "min_format": [
+          84,
+          0
+        ],
+        "max_format": [
+          84,
+          0
+        ]
+      },
+      {
+        "directory": "overlay_26_2",
+        "formats": [
+          88,
+          88
+        ],
+        "min_format": [
+          88,
+          0
+        ],
+        "max_format": [
+          88,
+          0
+        ]
+      }
+    ]
+  }
+}

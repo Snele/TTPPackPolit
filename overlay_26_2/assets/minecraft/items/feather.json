@@ -1,0 +1,532 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "entries": [
+      {
+        "threshold": 1,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:politmine/item/weapons/springfield"
+        }
+      },
+      {
+        "threshold": 2,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:politmine/item/weapons/lee_enfield"
+        }
+      },
+      {
+        "threshold": 3,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:politmine/item/weapons/lebel_1886"
+        }
+      },
+      {
+        "threshold": 4,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:politmine/item/weapons/gewehr_1888"
+        }
+      },
+      {
+        "threshold": 5,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:politmine/item/weapons/mosin_nagant"
+        }
+      },
+      {
+        "threshold": 6,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:politmine/item/weapons/mannlicher_1895"
+        }
+      },
+      {
+        "threshold": 7,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:politmine/item/weapons/hanyang_1888"
+        }
+      },
+      {
+        "threshold": 8,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:politmine/item/weapons/type38"
+        }
+      },
+      {
+        "threshold": 9,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:politmine/item/weapons/fusil_1917"
+        }
+      },
+      {
+        "threshold": 10,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:politmine/item/weapons/m1_carbine"
+        }
+      },
+      {
+        "threshold": 11,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:politmine/item/weapons/thompson"
+        }
+      },
+      {
+        "threshold": 12,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:politmine/item/weapons/stg44"
+        }
+      },
+      {
+        "threshold": 13,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:politmine/item/weapons/mg42"
+        }
+      },
+      {
+        "threshold": 14,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:politmine/item/weapons/mauserc96"
+        }
+      },
+      {
+        "threshold": 15,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:ttp/item/weapons/glock/static"
+        }
+      },
+      {
+        "threshold": 16,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:ttp/item/weapons/ak47/static"
+        }
+      },
+      {
+        "threshold": 17,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:ttp/item/weapons/m4a1/static"
+        }
+      },
+      {
+        "threshold": 18,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:ttp/item/weapons/dp28/static"
+        }
+      },
+      {
+        "threshold": 19,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:ttp/item/qualityarmory/gun/new/ak12/ak12"
+        }
+      },
+      {
+        "threshold": 20,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:ttp/item/qualityarmory/gun/new/malyuk/malyuk"
+        }
+      },
+      {
+        "threshold": 21,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:ttp/item/qualityarmory/gun/new/scarl/scarl"
+        }
+      },
+      {
+        "threshold": 22,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:ttp/item/qualityarmory/gun/new/sg550/sg550"
+        }
+      },
+      {
+        "threshold": 1001,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:politmine/item/weapons/springfieldaiming"
+        }
+      },
+      {
+        "threshold": 1002,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:politmine/item/weapons/lee_enfieldaiming"
+        }
+      },
+      {
+        "threshold": 1003,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:politmine/item/weapons/lebel_1886aiming"
+        }
+      },
+      {
+        "threshold": 1004,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:politmine/item/weapons/gewehr_1888aiming"
+        }
+      },
+      {
+        "threshold": 1005,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:politmine/item/weapons/mosin_nagantaiming"
+        }
+      },
+      {
+        "threshold": 1006,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:politmine/item/weapons/mannlicher_1895aiming"
+        }
+      },
+      {
+        "threshold": 1007,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:politmine/item/weapons/hanyang_1888aiming"
+        }
+      },
+      {
+        "threshold": 1008,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:politmine/item/weapons/type38aiming"
+        }
+      },
+      {
+        "threshold": 1009,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:politmine/item/weapons/fusil_1917aiming"
+        }
+      },
+      {
+        "threshold": 1010,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:politmine/item/weapons/m1_carbineaiming"
+        }
+      },
+      {
+        "threshold": 1011,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:politmine/item/weapons/thompsonaiming"
+        }
+      },
+      {
+        "threshold": 1012,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:politmine/item/weapons/stg44aiming"
+        }
+      },
+      {
+        "threshold": 1013,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:politmine/item/weapons/mg42aiming"
+        }
+      },
+      {
+        "threshold": 1014,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:politmine/item/weapons/mauserc96aiming"
+        }
+      },
+      {
+        "threshold": 1015,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:ttp/item/weapons/glock/aiming"
+        }
+      },
+      {
+        "threshold": 1016,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:ttp/item/weapons/ak47/aiming"
+        }
+      },
+      {
+        "threshold": 1017,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:ttp/item/weapons/m4a1/aiming"
+        }
+      },
+      {
+        "threshold": 1018,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:ttp/item/weapons/dp28/aiming"
+        }
+      },
+      {
+        "threshold": 1019,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:ttp/item/qualityarmory/gun/new/ak12/ak12zoom"
+        }
+      },
+      {
+        "threshold": 1020,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:ttp/item/qualityarmory/gun/new/malyuk/malyukzoom"
+        }
+      },
+      {
+        "threshold": 1021,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:ttp/item/qualityarmory/gun/new/scarl/scarlzoom"
+        }
+      },
+      {
+        "threshold": 1022,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:ttp/item/qualityarmory/gun/new/sg550/sg550zoom"
+        }
+      },
+      {
+        "threshold": 2001,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:politmine/item/weapons/springfieldsprinting"
+        }
+      },
+      {
+        "threshold": 2002,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:politmine/item/weapons/lee_enfieldsprinting"
+        }
+      },
+      {
+        "threshold": 2003,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:politmine/item/weapons/lebel_1886sprinting"
+        }
+      },
+      {
+        "threshold": 2004,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:politmine/item/weapons/gewehr_1888sprinting"
+        }
+      },
+      {
+        "threshold": 2005,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:politmine/item/weapons/mosin_nagantsprinting"
+        }
+      },
+      {
+        "threshold": 2006,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:politmine/item/weapons/mannlicher_1895sprinting"
+        }
+      },
+      {
+        "threshold": 2007,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:politmine/item/weapons/hanyang_1888sprinting"
+        }
+      },
+      {
+        "threshold": 2008,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:politmine/item/weapons/type38sprinting"
+        }
+      },
+      {
+        "threshold": 2009,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:politmine/item/weapons/fusil_1917sprinting"
+        }
+      },
+      {
+        "threshold": 2010,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:politmine/item/weapons/m1_carbinesprinting"
+        }
+      },
+      {
+        "threshold": 2011,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:politmine/item/weapons/thompsonsprinting"
+        }
+      },
+      {
+        "threshold": 2012,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:politmine/item/weapons/stg44sprinting"
+        }
+      },
+      {
+        "threshold": 2013,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:politmine/item/weapons/mg42sprinting"
+        }
+      },
+      {
+        "threshold": 2014,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:politmine/item/weapons/mauserc96sprinting"
+        }
+      },
+      {
+        "threshold": 2015,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:ttp/item/weapons/glock/run"
+        }
+      },
+      {
+        "threshold": 2016,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:ttp/item/weapons/ak47/run"
+        }
+      },
+      {
+        "threshold": 2017,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:ttp/item/weapons/m4a1/run"
+        }
+      },
+      {
+        "threshold": 2018,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:ttp/item/weapons/dp28/run"
+        }
+      },
+      {
+        "threshold": 2019,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:ttp/item/qualityarmory/gun/new/ak12/ak12run"
+        }
+      },
+      {
+        "threshold": 2020,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:ttp/item/qualityarmory/gun/new/malyuk/malyukrun"
+        }
+      },
+      {
+        "threshold": 2021,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:ttp/item/qualityarmory/gun/new/scarl/scarlrun"
+        }
+      },
+      {
+        "threshold": 2022,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:ttp/item/qualityarmory/gun/new/sg550/sg550run"
+        }
+      },
+      {
+        "threshold": 5002,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:ttp/item/qualityarmory/gun/new/ak12/ak12noammo"
+        }
+      },
+      {
+        "threshold": 5003,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:ttp/item/qualityarmory/gun/new/ak12/ak12reload"
+        }
+      },
+      {
+        "threshold": 5011,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:ttp/item/qualityarmory/gun/new/malyuk/malyuknoammo"
+        }
+      },
+      {
+        "threshold": 5012,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:ttp/item/qualityarmory/gun/new/malyuk/malyukreload"
+        }
+      },
+      {
+        "threshold": 5021,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:ttp/item/qualityarmory/gun/new/scarl/scarlnoammo"
+        }
+      },
+      {
+        "threshold": 5022,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:ttp/item/qualityarmory/gun/new/scarl/scarlreload"
+        }
+      },
+      {
+        "threshold": 5031,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:ttp/item/qualityarmory/gun/new/sg550/sg550noammo"
+        }
+      },
+      {
+        "threshold": 5032,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:ttp/item/qualityarmory/gun/new/sg550/sg550reload"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/feather"
+    }
+  },
+  "oversized_in_gui": true
+}

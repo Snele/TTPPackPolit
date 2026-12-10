@@ -1,0 +1,90 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "entries": [
+      {
+        "threshold": 1000,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:ttp/item/feather/empty"
+        }
+      },
+      {
+        "threshold": 1001,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:ttp/item/gui/battlepass/battlepass"
+        }
+      },
+      {
+        "threshold": 1002,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:ttp/item/gui/battlepass/bar"
+        }
+      },
+      {
+        "threshold": 1101,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:ttp/item/gui/battlepass/nopass"
+        }
+      },
+      {
+        "threshold": 1102,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:ttp/item/gui/battlepass/locked"
+        }
+      },
+      {
+        "threshold": 1103,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:ttp/item/gui/battlepass/unlocked"
+        }
+      },
+      {
+        "threshold": 1104,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:ttp/item/gui/battlepass/claimed"
+        }
+      },
+      {
+        "threshold": 1201,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:ttp/item/gui/battlepass/opened"
+        }
+      },
+      {
+        "threshold": 1202,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:ttp/item/gui/battlepass/closed"
+        }
+      },
+      {
+        "threshold": 1301,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:ttp/item/gui/battlepass/scroll/opened"
+        }
+      },
+      {
+        "threshold": 1302,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:ttp/item/gui/battlepass/scroll/closed"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/light_blue_dye"
+    }
+  }
+}
