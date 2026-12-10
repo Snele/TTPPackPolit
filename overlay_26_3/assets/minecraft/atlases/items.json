@@ -1,0 +1,11 @@
+{
+  "sources": [
+    { "type": "minecraft:directory", "source": "politmine", "prefix": "politmine/" },
+    { "type": "minecraft:directory", "source": "ttp", "prefix": "ttp/" },
+    { "type": "minecraft:directory", "source": "weapons", "prefix": "weapons/" },
+    { "type": "minecraft:directory", "source": "battlepass", "prefix": "battlepass/" },
+    { "type": "minecraft:directory", "source": "default", "prefix": "default/" },
+    { "type": "minecraft:directory", "source": "drop", "prefix": "drop/" },
+    { "type": "minecraft:directory", "source": "orc_texture", "prefix": "orc_texture/" }
+  ]
+}
